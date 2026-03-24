@@ -1,0 +1,123 @@
+2026-03-23 17:45:19,081 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:batchEmbedContents "HTTP/1.1 404 Not Found"
+2026-03-23 17:57:24,704 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/text-embedding-001:batchEmbedContents "HTTP/1.1 404 Not Found"
+2026-03-23 18:04:08,648 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-23 18:06:16,109 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-23 18:06:16,596 - INFO - Query: name one open source LLM
+2026-03-23 18:06:16,597 - INFO - Retrieved: []
+2026-03-23 18:07:36,006 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-23 18:07:36,031 - INFO - Query: name one open source LLM model
+2026-03-23 18:07:36,031 - INFO - Retrieved: []
+2026-03-23 18:28:39,840 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-23 18:28:39,872 - INFO - Query: Name one open source LLM
+2026-03-23 18:28:39,872 - INFO - Retrieved: []
+2026-03-23 18:28:40,506 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-23 18:28:40,522 - INFO - AFC is enabled with max remote calls: 10.
+2026-03-23 18:28:40,691 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash:streamGenerateContent?alt=sse "HTTP/1.1 404 Not Found"
+2026-03-23 18:28:40,693 - ERROR - Generation error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-23 18:37:20,035 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-23 18:37:20,066 - INFO - Query: Name one open source LLM
+2026-03-23 18:37:20,067 - INFO - Retrieved: []
+2026-03-23 18:37:20,530 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-23 18:37:20,556 - INFO - AFC is enabled with max remote calls: 10.
+2026-03-23 18:37:23,215 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-03-23 18:38:03,586 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-23 18:38:03,610 - INFO - Query: 3 ways to use LLM models
+2026-03-23 18:38:03,611 - INFO - Retrieved: []
+2026-03-23 18:38:04,083 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-23 18:38:04,095 - INFO - AFC is enabled with max remote calls: 10.
+2026-03-23 18:38:05,749 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-03-23 18:40:08,370 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-23 18:40:08,400 - INFO - Query: 3 ways to use LLM models
+2026-03-23 18:40:08,400 - INFO - Retrieved: []
+2026-03-23 18:40:08,866 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-23 18:40:08,879 - INFO - AFC is enabled with max remote calls: 10.
+2026-03-23 18:40:10,466 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-03-23 18:45:35,357 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-23 18:55:35,018 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-23 18:59:49,030 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-23 19:00:10,577 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-23 19:00:10,762 - INFO - Query: Name one open source LLM
+2026-03-23 19:00:10,763 - INFO - Retrieved: ['Some important open source LLM models are:\r\nLlama is owned by Meta\r\nGemma is owned by Google\r\nGPT-OSS is owned by OpenAI\r\n\r\n3 ways to use LLM models: \r\n - chat interfaces\r\n - API (Frameworks like LangChain or Managed AI cloud services like Amazon Bedrock, Google Vertex or Azure ML)\r\n - locally (using HuggingFace Transformers Library; with Ollama locally)\r\n\r\nLLMS come in 3 flavors: Base, Chat/Instruct, Reasoning/Thinking', 'Some important open source LLM models are:\r\nLlama is owned by Meta\r\nGemma is owned by Google\r\nGPT-OSS is owned by OpenAI\r\n\r\n3 ways to use LLM models: \r\n - chat interfaces\r\n - API (Frameworks like LangChain or Managed AI cloud services like Amazon Bedrock, Google Vertex or Azure ML)\r\n - locally (using HuggingFace Transformers Library; with Ollama locally)\r\n\r\nLLMS come in 3 flavors: Base, Chat/Instruct, Reasoning/Thinking']
+2026-03-23 19:00:11,294 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-23 19:00:11,337 - INFO - AFC is enabled with max remote calls: 10.
+2026-03-23 19:00:12,904 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-03-23 19:08:43,377 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 400 Bad Request"
+2026-03-23 19:08:49,494 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 400 Bad Request"
+2026-03-23 19:11:28,230 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 400 Bad Request"
+2026-03-23 19:13:24,276 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 04:30:53,605 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 04:31:19,332 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 04:31:19,404 - INFO - Query: What are all the open source LLM models?
+2026-03-24 04:31:19,404 - INFO - Retrieved: ['Some important open source LLM models are:\r\nLlama is owned by Meta\r\nGemma is owned by Google\r\nGPT-OSS is owned by OpenAI\r\n\r\n3 ways to use LLM models: \r\n - chat interfaces\r\n - API (Frameworks like LangChain or Managed AI cloud services like Amazon Bedrock, Google Vertex or Azure ML)\r\n - locally (using HuggingFace Transformers Library; with Ollama locally)\r\n\r\nLLMS come in 3 flavors: Base, Chat/Instruct, Reasoning/Thinking']
+2026-03-24 04:31:19,913 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 04:31:19,941 - INFO - AFC is enabled with max remote calls: 10.
+2026-03-24 04:31:21,877 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-03-24 04:55:07,817 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 04:55:07,856 - INFO - Query: What are some open source LLM models?
+2026-03-24 04:55:07,857 - INFO - Retrieved: []
+2026-03-24 04:55:08,381 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 04:55:08,395 - INFO - AFC is enabled with max remote calls: 10.
+2026-03-24 04:55:10,095 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-03-24 04:55:18,091 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 04:55:44,644 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 04:55:44,678 - INFO - Query: Name some open source LLM models?
+2026-03-24 04:55:44,679 - INFO - Retrieved: ['Some important open source LLM models are:\r\nLlama is owned by Meta\r\nGemma is owned by Google\r\nGPT-OSS is owned by OpenAI\r\n\r\n3 ways to use LLM models: \r\n - chat interfaces\r\n - API (Frameworks like LangChain or Managed AI cloud services like Amazon Bedrock, Google Vertex or Azure ML)\r\n - locally (using HuggingFace Transformers Library; with Ollama locally)\r\n\r\nLLMS come in 3 flavors: Base, Chat/Instruct, Reasoning/Thinking']
+2026-03-24 04:55:45,115 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 04:55:45,126 - INFO - AFC is enabled with max remote calls: 10.
+2026-03-24 04:55:47,254 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-03-24 05:02:50,453 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:03:05,465 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:03:05,520 - INFO - Query: LLMs come in what flavors?
+2026-03-24 05:03:05,521 - INFO - Retrieved: ['Some important open source LLM models are:\r\nLlama is owned by Meta\r\nGemma is owned by Google\r\nGPT-OSS is owned by OpenAI\r\n\r\n3 ways to use LLM models: \r\n - chat interfaces\r\n - API (Frameworks like LangChain or Managed AI cloud services like Amazon Bedrock, Google Vertex or Azure ML)\r\n - locally (using HuggingFace Transformers Library; with Ollama locally)\r\n\r\nLLMS come in 3 flavors: Base, Chat/Instruct, Reasoning/Thinking']
+2026-03-24 05:03:05,935 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:03:05,969 - INFO - AFC is enabled with max remote calls: 10.
+2026-03-24 05:03:10,575 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-03-24 05:15:00,087 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:15:00,133 - INFO - Query: LLMs come in which flavors?
+2026-03-24 05:15:00,133 - INFO - Retrieved: []
+2026-03-24 05:15:00,569 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:15:00,605 - INFO - AFC is enabled with max remote calls: 10.
+2026-03-24 05:15:02,217 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-03-24 05:15:28,637 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:15:38,963 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:15:38,989 - INFO - Query: LLMs come in which flavors?
+2026-03-24 05:15:38,989 - INFO - Retrieved: ['Some important open source LLM models are:\r\nLlama is owned by Meta\r\nGemma is owned by Google\r\nGPT-OSS is owned by OpenAI\r\n\r\n3 ways to use LLM models: \r\n - chat interfaces\r\n - API (Frameworks like LangChain or Managed AI cloud services like Amazon Bedrock, Google Vertex or Azure ML)\r\n - locally (using HuggingFace Transformers Library; with Ollama locally)\r\n\r\nLLMS come in 3 flavors: Base, Chat/Instruct, Reasoning/Thinking']
+2026-03-24 05:15:39,526 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:15:39,541 - INFO - AFC is enabled with max remote calls: 10.
+2026-03-24 05:15:41,313 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-03-24 05:17:59,455 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:18:13,540 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:18:13,582 - INFO - Query: what are some flavors of LLM models?
+2026-03-24 05:18:13,582 - INFO - Retrieved: ['Some important open source LLM models are:\r\nLlama is owned by Meta\r\nGemma is owned by Google\r\nGPT-OSS is owned by OpenAI\r\n\r\n3 ways to use LLM models: \r\n - chat interfaces\r\n - API (Frameworks like LangChain or Managed AI cloud services like Amazon Bedrock, Google Vertex or Azure ML)\r\n - locally (using HuggingFace Transformers Library; with Ollama locally)\r\n\r\nLLMS come in 3 flavors: Base, Chat/Instruct, Reasoning/Thinking']
+2026-03-24 05:18:14,009 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:18:14,033 - INFO - AFC is enabled with max remote calls: 10.
+2026-03-24 05:18:15,532 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-03-24 05:24:08,809 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:25:10,731 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:25:10,783 - INFO - Query: how to use LLM models?
+2026-03-24 05:25:10,784 - INFO - Retrieved: ['Some important open source LLM models are:\r\nLlama is owned by Meta\r\nGemma is owned by Google\r\nGPT-OSS is owned by OpenAI\r\n\r\n3 ways to use LLM models: \r\n - chat interfaces\r\n - API (Frameworks like LangChain or Managed AI cloud services like Amazon Bedrock, Google Vertex or Azure ML)\r\n - locally (using HuggingFace Transformers Library; with Ollama locally)\r\n\r\nLLMS come in 3 flavors: Base, Chat/Instruct, Reasoning/Thinking']
+2026-03-24 05:25:11,252 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:25:11,290 - INFO - AFC is enabled with max remote calls: 10.
+2026-03-24 05:25:13,499 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-03-24 05:37:46,142 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:38:16,450 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:38:16,488 - INFO - Query: wats up?
+2026-03-24 05:38:16,489 - INFO - Retrieved: ['Some important open source LLM models are:\r\nLlama is owned by Meta\r\nGemma is owned by Google\r\nGPT-OSS is owned by OpenAI\r\n\r\n3 ways to use LLM models: \r\n - chat interfaces\r\n - API (Frameworks like LangChain or Managed AI cloud services like Amazon Bedrock, Google Vertex or Azure ML)\r\n - locally (using HuggingFace Transformers Library; with Ollama locally)\r\n\r\nLLMS come in 3 flavors: Base, Chat/Instruct, Reasoning/Thinking']
+2026-03-24 05:38:17,016 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:38:17,058 - INFO - AFC is enabled with max remote calls: 10.
+2026-03-24 05:38:18,896 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-03-24 05:38:44,228 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:38:44,262 - INFO - Query: who is the president?
+2026-03-24 05:38:44,263 - INFO - Retrieved: ['Some important open source LLM models are:\r\nLlama is owned by Meta\r\nGemma is owned by Google\r\nGPT-OSS is owned by OpenAI\r\n\r\n3 ways to use LLM models: \r\n - chat interfaces\r\n - API (Frameworks like LangChain or Managed AI cloud services like Amazon Bedrock, Google Vertex or Azure ML)\r\n - locally (using HuggingFace Transformers Library; with Ollama locally)\r\n\r\nLLMS come in 3 flavors: Base, Chat/Instruct, Reasoning/Thinking']
+2026-03-24 05:38:44,696 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:38:44,710 - INFO - AFC is enabled with max remote calls: 10.
+2026-03-24 05:38:46,293 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-03-24 05:40:37,480 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:40:59,383 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:52:12,767 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:52:15,669 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:52:15,703 - INFO - Query: Who is the president of America?
+2026-03-24 05:52:15,703 - INFO - Retrieved: ['Some important open source LLM models are:\r\nLlama is owned by Meta\r\nGemma is owned by Google\r\nGPT-OSS is owned by OpenAI\r\n\r\n3 ways to use LLM models: \r\n - chat interfaces\r\n - API (Frameworks like LangChain or Managed AI cloud services like Amazon Bedrock, Google Vertex or Azure ML)\r\n - locally (using HuggingFace Transformers Library; with Ollama locally)\r\n\r\nLLMS come in 3 flavors: Base, Chat/Instruct, Reasoning/Thinking']
+2026-03-24 05:52:16,140 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-03-24 05:52:16,162 - INFO - AFC is enabled with max remote calls: 10.
+2026-03-24 05:52:18,017 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
